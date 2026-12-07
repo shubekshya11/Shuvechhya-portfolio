@@ -1,26 +1,30 @@
 @import "tailwindcss";
+@import "../styles/index.css";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-cream: #F3EFE7;
+  --color-charcoal: #292824;
+  --color-brown: #A18B75;
+  --color-stone: #DED6C9;
 }
 
+/* Tailwind CSS v4 @theme rule - valid syntax for v4 */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --color-cream: var(--color-cream);
+  --color-charcoal: var(--color-charcoal);
+  --color-brown: var(--color-brown);
+  --color-stone: var(--color-stone);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+  --font-serif: var(--font-dm-serif-display);
+  --font-sans: var(--font-poppins);
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  --spacing-4xl: 6rem;
+  --spacing-5xl: 8rem;
+  --spacing-6xl: 10rem;
+  --spacing-7xl: 12rem;
+  --spacing-8xl: 16rem;
+
+  --radius-none: 0;
+  --radius-sm: 2px;
+  --radius-md: 4px;
 }

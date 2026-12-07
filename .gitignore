@@ -39,3 +39,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# confidential & private files
+*.key
+*.p12
+*.pfx
+secrets/
+private/
+*.secret
+
+# documentation (optional - remove if you want to commit .md files)
+*.md
+!README.md

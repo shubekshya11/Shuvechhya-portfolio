@@ -1,0 +1,170 @@
+/* Editorial Design System Styles */
+
+/* Typography Hierarchy */
+.typography-display {
+  font-family: var(--font-dm-serif-display);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.typography-heading-xl {
+  font-family: var(--font-dm-serif-display);
+  font-weight: 400;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.typography-heading-lg {
+  font-family: var(--font-dm-serif-display);
+  font-weight: 400;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.typography-heading-md {
+  font-family: var(--font-poppins);
+  font-weight: 600;
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+  line-height: 1.3;
+  letter-spacing: -0.005em;
+}
+
+.typography-heading-sm {
+  font-family: var(--font-poppins);
+  font-weight: 600;
+  font-size: 1rem;
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+
+.typography-body-lg {
+  font-family: var(--font-poppins);
+  font-weight: 400;
+  font-size: 1.125rem;
+  line-height: 1.7;
+  letter-spacing: 0.005em;
+}
+
+.typography-body {
+  font-family: var(--font-poppins);
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.65;
+  letter-spacing: 0.005em;
+}
+
+.typography-body-sm {
+  font-family: var(--font-poppins);
+  font-weight: 400;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  letter-spacing: 0.01em;
+}
+
+.typography-caption {
+  font-family: var(--font-poppins);
+  font-weight: 400;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* Section Numbering */
+.section-number {
+  font-family: var(--font-poppins);
+  font-weight: 400;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-brown);
+}
+
+/* Fine Borders */
+.border-fine {
+  border: 1px solid var(--color-stone);
+}
+
+.border-fine-charcoal {
+  border: 1px solid var(--color-charcoal);
+}
+
+.border-fine-brown {
+  border: 1px solid var(--color-brown);
+}
+
+/* Subtle Motion */
+.motion-subtle {
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.motion-fast {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Editorial Spacing */
+.section-spacing {
+  padding-top: var(--spacing-6xl);
+  padding-bottom: var(--spacing-6xl);
+}
+
+.section-spacing-sm {
+  padding-top: var(--spacing-4xl);
+  padding-bottom: var(--spacing-4xl);
+}
+
+/* Link Styles */
+.link-editorial {
+  color: var(--color-brown);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  transition: color 0.3s ease;
+}
+
+.link-editorial:hover {
+  color: var(--color-charcoal);
+}
+
+/* Code Typography */
+.typography-code {
+  font-family: var(--font-poppins);
+  font-weight: 400;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  letter-spacing: 0;
+}
+
+/* Editorial List Styles */
+.list-editorial {
+  list-style: none;
+  padding-left: 0;
+}
+
+.list-editorial li {
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.list-editorial li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: var(--color-brown);
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
