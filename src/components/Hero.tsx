@@ -2,9 +2,6 @@
 
 import React from 'react';
 
-/**
- * Hero component with editorial typography and subtle entrance animation.
- */
 export function Hero() {
   return (
     <section

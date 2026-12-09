@@ -5,16 +5,6 @@ interface SectionNumberProps {
   className?: string;
 }
 
-/**
- * SectionNumber component for editorial section numbering.
- *
- * Displays a section number (e.g., "01", "02", "03") in Poppins
- * with muted brown color and uppercase styling.
- *
- * @example
- * <SectionNumber number={1} />
- * <SectionNumber number="01" className="mb-4" />
- */
 export function SectionNumber({ number, className = '' }: SectionNumberProps) {
   const formattedNumber = typeof number === 'number'
     ? number.toString().padStart(2, '0')

@@ -10,9 +10,6 @@ interface ProjectCardProps {
   index: number;
 }
 
-/**
- * ProjectCard component for displaying individual projects with editorial styling.
- */
 export function ProjectCard({ project, index }: ProjectCardProps) {
   const [isHovered, setIsHovered] = useState(false);
 
@@ -26,11 +23,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
         animation: `fadeInUp 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards ${index * 0.1}s`,
       }}
     >
-      <a
-        href={project.caseStudyLink}
-        className="block h-full"
-        aria-label={`View case study for ${project.title}`}
-      >
+      <div className="block h-full">
         <div
           className="relative overflow-hidden"
           style={{
@@ -52,7 +45,8 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
               alt={`${project.title} project screenshot`}
               fill
               className="object-cover"
-              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 600px"
+              quality={95}
             />
           </div>
         </div>
@@ -124,23 +118,62 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
             ))}
           </div>
 
-          <div
-            className="pt-2"
-            style={{
-              color: 'var(--color-brown)',
-              textDecoration: 'underline',
-              textUnderlineOffset: '3px',
-              textDecorationThickness: '1px',
-              fontFamily: 'var(--font-poppins)',
-              fontSize: '1rem',
-              fontWeight: 500,
-              transition: 'color 0.3s ease',
-            }}
-          >
-            View case study
+          <div className="pt-2 flex flex-wrap gap-4">
+            {project.githubLink && (
+              <a
+                href={project.githubLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="motion-subtle"
+                style={{
+                  color: 'var(--color-brown)',
+                  textDecoration: 'underline',
+                  textUnderlineOffset: '3px',
+                  textDecorationThickness: '1px',
+                  fontFamily: 'var(--font-poppins)',
+                  fontSize: '1rem',
+                  fontWeight: 500,
+                  transition: 'color 0.3s ease',
+                }}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.color = 'var(--color-charcoal)';
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.color = 'var(--color-brown)';
+                }}
+              >
+                View Code
+              </a>
+            )}
+            {project.liveDemoLink && (
+              <a
+                href={project.liveDemoLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="motion-subtle"
+                style={{
+                  color: 'var(--color-brown)',
+                  textDecoration: 'underline',
+                  textUnderlineOffset: '3px',
+                  textDecorationThickness: '1px',
+                  fontFamily: 'var(--font-poppins)',
+                  fontSize: '1rem',
+                  fontWeight: 500,
+                  transition: 'color 0.3s ease',
+                }}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.color = 'var(--color-charcoal)';
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.color = 'var(--color-brown)';
+                }}
+              >
+                Live Demo
+              </a>
+            )}
           </div>
         </div>
-      </a>
+      </div>
     </article>
   );
 }
