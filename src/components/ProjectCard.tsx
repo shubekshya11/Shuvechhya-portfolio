@@ -29,7 +29,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
           style={{
             border: '1px solid var(--color-stone)',
             borderRadius: '4px',
-            marginBottom: '1.5rem',
+            marginBottom: '1rem md:1.5rem',
             backgroundColor: 'var(--color-stone)',
           }}
         >
@@ -71,7 +71,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
           </div>
 
           <h3
-            className="text-2xl md:text-3xl"
+            className="text-xl sm:text-2xl md:text-3xl"
             style={{
               fontFamily: 'var(--font-dm-serif-display)',
               fontWeight: 400,
@@ -84,7 +84,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
           </h3>
 
           <p
-            className="text-base md:text-lg"
+            className="text-sm md:text-base lg:text-lg"
             style={{
               fontFamily: 'var(--font-poppins)',
               fontWeight: 400,

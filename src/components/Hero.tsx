@@ -5,17 +5,17 @@ import React from 'react';
 export function Hero() {
   return (
     <section
-      className="w-full py-16 md:py-24 lg:py-32 motion-subtle"
+      className="w-full py-12 md:py-16 lg:py-24 xl:py-32 motion-subtle"
       style={{
         animation: 'fadeInUp 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards',
         opacity: 0,
       }}
     >
-      <div className="px-6 md:px-12 lg:px-16">
+      <div className="px-4 md:px-6 lg:px-12 xl:px-16">
         <div className="max-w-3xl">
           {/* Main Headline */}
           <h1
-            className="mb-8 text-4xl md:text-5xl lg:text-6xl leading-tight"
+            className="mb-6 md:mb-8 text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-tight"
             style={{
               fontFamily: 'var(--font-dm-serif-display)',
               fontWeight: 400,
@@ -36,7 +36,7 @@ export function Hero() {
 
           {/* Supporting Text */}
           <p
-            className="mb-12 text-lg md:text-xl max-w-2xl"
+            className="mb-8 md:mb-12 text-base md:text-lg lg:text-xl max-w-2xl"
             style={{
               fontFamily: 'var(--font-poppins)',
               fontWeight: 400,
@@ -50,7 +50,7 @@ export function Hero() {
           </p>
 
           {/* Location and Availability */}
-          <div className="mb-12 space-y-2">
+          <div className="mb-8 md:mb-12 space-y-2">
             <div
               className="typography-caption"
               style={{
@@ -82,7 +82,7 @@ export function Hero() {
           </div>
 
           {/* Action Links */}
-          <div className="flex flex-col sm:flex-row gap-4 sm:gap-8">
+          <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 md:gap-8">
             <a
               href="#work"
               className="inline-block motion-subtle"

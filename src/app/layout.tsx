@@ -19,6 +19,10 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   title: "Portfolio",
   description: "Personal developer portfolio",
+  viewport: {
+    width: "device-width",
+    initialScale: 1,
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
