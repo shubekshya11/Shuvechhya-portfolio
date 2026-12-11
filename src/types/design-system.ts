@@ -51,6 +51,26 @@ export type BorderColor = 'stone' | 'charcoal' | 'brown';
 // Z-Index Scale
 export type ZIndex = 'base' | 'dropdown' | 'sticky' | 'header' | 'modal' | 'tooltip';
 
+// Work Experience Type
+export interface WorkExperience {
+  id: number;
+  title: string;
+  date: string;
+  company: string;
+  description: string[];
+  links?: {
+    github?: string;
+    demo?: string;
+  };
+  clients?: {
+    name: string;
+    links?: {
+      github?: string;
+      demo?: string;
+    };
+  }[];
+}
+
 // Breakpoint Names
 export type Breakpoint = 'sm' | 'md' | 'lg' | 'xl' | '2xl';
 

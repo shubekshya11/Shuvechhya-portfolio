@@ -41,17 +41,33 @@ const skills: Skill[] = [
 export function Skills() {
   return (
     <section
-      className="w-full py-12 md:py-16 lg:py-24 xl:py-32"
+      className="block w-full min-w-0 pt-16 md:pt-24 pb-8 md:pb-12"
       style={{
         borderTop: '1px solid var(--color-stone)',
       }}
     >
-      <div className="px-4 md:px-6 lg:px-12 xl:px-16">
-        {/* Section Header */}
-        <div className="mb-8 md:mb-12">
-          <SectionNumber number={1} className="mb-4" />
+      <div className="grid grid-cols-1 md:grid-cols-[14rem_1fr] gap-8 md:gap-12">
+        {/* Left Label Column */}
+        <div className="w-full min-w-0">
+          <span
+            className="block"
+            style={{
+              fontFamily: 'var(--font-poppins)',
+              fontSize: '0.75rem',
+              fontWeight: 500,
+              letterSpacing: '0.1em',
+              textTransform: 'uppercase',
+              color: 'var(--color-brown)',
+            }}
+          >
+            Skills
+          </span>
+        </div>
+
+        {/* Right Content Column */}
+        <div className="w-full min-w-0">
           <h2
-            className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl"
+            className="mb-8 md:mb-12 text-2xl sm:text-3xl md:text-4xl"
             style={{
               fontFamily: 'var(--font-dm-serif-display)',
               fontWeight: 400,
@@ -62,49 +78,54 @@ export function Skills() {
           >
             Skills & Technologies
           </h2>
-        </div>
 
-        {/* Skills Grid */}
-        <ul className="mt-8 md:mt-12 grid auto-rows-fr grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4 md:gap-6">
-  {skills.map((skill, index) => (
-    <li
-      key={skill.name}
-      className="motion-subtle flex h-40 min-w-0 flex-col items-center justify-center gap-4 rounded-lg border border-stone-300/60 px-4 text-center md:h-44"
-      style={{
-        opacity: 0,
-        animation: `fadeInUp 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards ${index * 0.05}s`,
-        borderColor: 'var(--color-stone)',
-        backgroundColor: 'var(--color-cream)',
-        transition: 'border-color 0.3s ease, transform 0.3s ease',
-      }}
-      onMouseEnter={(e) => {
-        e.currentTarget.style.borderColor = 'var(--color-brown)';
-        e.currentTarget.style.transform = 'translateY(-4px)';
-      }}
-      onMouseLeave={(e) => {
-        e.currentTarget.style.borderColor = 'var(--color-stone)';
-        e.currentTarget.style.transform = 'translateY(0)';
-      }}
-    >
-      <div
-        className="flex h-16 w-16 shrink-0 items-center justify-center md:h-20 md:w-20 [&>svg]:h-full [&>svg]:w-full [&>img]:h-full [&>img]:w-full [&>img]:object-contain"
-        style={{ color: skill.color }}
-      >
-        {skill.icon}
-      </div>
-      <span
-        className="text-sm leading-tight"
-        style={{
-          fontFamily: 'var(--font-poppins)',
-          fontWeight: 500,
-          color: 'var(--color-charcoal)',
-        }}
-      >
-        {skill.name}
-      </span>
-    </li>
-  ))}
-        </ul>
+          {/* Skills Grid */}
+          <ul className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4 md:gap-6">
+            {skills.map((skill, index) => (
+              <li
+                key={skill.name}
+                className="motion-subtle flex flex-col items-center justify-center gap-3 rounded-lg border border-stone-300/60 px-3 py-4 text-center"
+                style={{
+                  opacity: 0,
+                  animation: `fadeInUp 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards ${index * 0.05}s`,
+                  borderColor: 'var(--color-stone)',
+                  backgroundColor: 'var(--color-cream)',
+                  transition: 'border-color 0.3s ease, transform 0.3s ease',
+                }}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.borderColor = 'var(--color-brown)';
+                  e.currentTarget.style.transform = 'translateY(-4px)';
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.borderColor = 'var(--color-stone)';
+                  e.currentTarget.style.transform = 'translateY(0)';
+                }}
+              >
+                <div
+                  className="h-12 w-12 object-contain"
+                  style={{
+                    color: skill.color,
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                  }}
+                >
+                  {skill.icon}
+                </div>
+                <span
+                  className="text-xs sm:text-sm leading-tight"
+                  style={{
+                    fontFamily: 'var(--font-poppins)',
+                    fontWeight: 500,
+                    color: 'var(--color-charcoal)',
+                  }}
+                >
+                  {skill.name}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
   );

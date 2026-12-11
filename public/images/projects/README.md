@@ -2,15 +2,11 @@
 
 Place project screenshots in this directory with the following filenames:
 
-## Client Work
-- `nemt.png` - NEMT non-emergency medical transportation website screenshot
-- `trinova.png` - Trinova business solutions platform screenshot
-
-## Featured Projects
+## Selected Projects
 - `workride.png` - WorkRide employee ride-sharing platform screenshot
 - `careerconnect.png` - CareerConnect job portal screenshot
-- `realestate.png` - RealEstatePlatform real estate management screenshot
-- `novelnest.png` - NovelNest book discovery platform screenshot
+- `nemt.png` - Guideway NEMT non-emergency medical transportation website screenshot
+- `trinova.png` - Educational Consultancy Platform screenshot
 
 ## Image Specifications for Crisp Display
 
