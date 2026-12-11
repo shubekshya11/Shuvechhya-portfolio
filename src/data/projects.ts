@@ -32,7 +32,7 @@ export const projects: Project[] = [
     description:
       'A job portal with job listings, user authentication, applications, and role-based dashboards for job seekers and employers.',
     technologies: ['Next.js', 'React', 'PostgreSQL'],
-    image: '/images/projects/careerconnect.png',
+    image: '/images/projects/careerconnect1.png',
     projectCategory: 'featured',
     githubLink: 'https://github.com/shubekshya11/CareerConnect',
     liveDemoLink: 'https://careerconnect-demo.com',
@@ -58,5 +58,29 @@ export const projects: Project[] = [
     image: '/images/projects/trinova.png',
     projectCategory: 'client',
     liveDemoLink: 'https://www.trinovaeducation.com.np/',
+  },
+  {
+    id: 5,
+    title: 'House Price Prediction System',
+    category: 'Real Estate Platform',
+    description:
+      'A platform for house price prediction and property buying. Features include property listings, price prediction models, and search functionality.',
+    technologies: ['Django', 'Python', 'PostgreSQL', 'Machine Learning'],
+    image: '/images/projects/realestate.png',
+    projectCategory: 'featured',
+    githubLink: 'https://github.com/shubekshya11/RealEstatePlatform',
+    liveDemoLink: 'https://realestate-demo.com',
+  },
+  {
+    id: 6,
+    title: 'NovelNest',
+    category: 'E-commerce Bookstore',
+    description:
+      'An e-commerce bookstore with features for browsing books, shopping cart functionality, user authentication, and order management.',
+    technologies: ['PHP', 'MySQL', 'HTML', 'CSS', 'JavaScript'],
+    image: '/images/projects/novelnest.png',
+    projectCategory: 'featured',
+    githubLink: 'https://github.com/shubekshya11/NovelNest',
+    liveDemoLink: 'https://novelnest-demo.com',
   },
 ];

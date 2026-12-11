@@ -7,11 +7,11 @@ export const workExperience: WorkExperience[] = [
     date: '2026 — Present',
     company: 'Client Projects',
     description: [
-      'Developed responsive websites based on client requirements.',
-      'Implemented frontend interfaces and website functionality using Next.js and React.',
-      'Worked with clients to understand requirements and incorporate feedback.',
-      'Handled website updates, improvements, and deployment-related tasks.',
-    ],
+  'Developed a full-stack platforms using Next.js, React, PostgreSQL, implementing responsive interfaces and database-driven functionality',
+  'Translated client requirements into functional, user-friendly web interfaces.',
+  'Implemented website features and refined layouts based on client feedback.',
+  'Managed website updates, SEO-related improvements, and deployment of client projects.',
+],
     clients: [
       {
         name: 'Trinova',
@@ -33,11 +33,12 @@ export const workExperience: WorkExperience[] = [
     date: 'August 2025 — January 2026',
     company: 'Sakchha Technology Pvt. Ltd. · Lalitpur, Nepal',
     description: [
-      'Developed web application features using React, Next.js, TypeScript, and Node.js.',
-      'Built reusable UI components and integrated REST APIs.',
-      'Worked with authentication, PostgreSQL, and backend services.',
-      'Debugged issues and implemented updates based on project requirements.',
-      'Used Git and Bitbucket for version control and collaboration.',
-    ],
+  'Developed and maintained web application features using React, Next.js, TypeScript, and Node.js.',
+  'Built reusable, responsive UI components for consistent application interfaces.',
+  'Integrated REST APIs to connect frontend components with backend services.',
+  'Worked on authentication, PostgreSQL, and database-driven functionality.',
+  'Troubleshot application issues and refined features based on project requirements.',
+  'Used Git and Bitbucket for version control and team collaboration.',
+],
   },
 ];
