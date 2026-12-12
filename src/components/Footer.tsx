@@ -1,6 +1,14 @@
-import React from 'react';
+'use client';
+
+import React, { useState, useEffect } from 'react';
 
 export function Footer() {
+  const [currentYear, setCurrentYear] = useState(2026);
+
+  useEffect(() => {
+    setCurrentYear(new Date().getFullYear());
+  }, []);
+
   return (
     <footer
       className="block w-full min-w-0 pt-8 md:pt-12 mt-8 md:mt-12"
@@ -17,7 +25,7 @@ export function Footer() {
           letterSpacing: '0.005em',
         }}
       >
-        Kathmandu, Nepal · © 2026 Shuvechhya Lama
+        Kathmandu, Nepal · © {currentYear} Shuvechhya Lama
       </p>
     </footer>
   );
