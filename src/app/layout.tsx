@@ -17,8 +17,11 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Portfolio",
+  title: "Shuvechhya Lama | Portfolio",
   description: "Personal developer portfolio",
+  icons: {
+    icon: "/favicon.ico",
+  },
   viewport: {
     width: "device-width",
     initialScale: 1,
